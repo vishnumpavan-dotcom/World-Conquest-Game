@@ -1,6 +1,6 @@
 import random
 
-soldier_count = 100
+soldier_count = 110
 gold = 100
 turn = 0
 previous_territories = 4
