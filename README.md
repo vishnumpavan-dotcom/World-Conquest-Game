@@ -33,9 +33,12 @@ Each territory has different difficulty levels, requiring smart decisions with s
 
 Make sure you have Python 3.6+ installed.
 
-bash 
+bash
+
 git clone https://github.com/vishnumpavan-dotcom/World-Conquest-Game.git
+
 cd World-Conquest-Game
+
 python main.py
 
 ## 🎯 How to Play
