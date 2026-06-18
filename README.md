@@ -33,12 +33,12 @@ Each territory has different difficulty levels, requiring smart decisions with s
 
 Make sure you have Python 3.6+ installed.
 
-```bash
+bash 
 git clone https://github.com/vishnumpavan-dotcom/World-Conquest-Game.git
 cd World-Conquest-Game
 python main.py
 
-🎯 How to Play
+## 🎯 How to Play
 
 * Choose actions each turn (attack, recruit, defend, or gather resources)
 * Manage your soldiers and gold carefully
@@ -47,7 +47,7 @@ python main.py
 
 ⸻
 
-👤 Credits
+## 👤 Credits
 
 Created by Vishnu Pavan
 Built with Python + VS Code + GitHub
